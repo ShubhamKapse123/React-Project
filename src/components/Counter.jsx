@@ -1,8 +1,8 @@
 import { useDispatch, useSelector } from 'react-redux'
-import { decrement, increment, incrementByAmount, reset } from './features/counter/counterSlice'
-import './App.css'
+import { decrement, increment, incrementByAmount, reset } from '../features/counter/counterSlice'
+import '../styles/Counter.css'
 
-function App() {
+function Counter() {
   const count = useSelector((state) => state.counter.value)
   const dispatch = useDispatch()
 
@@ -75,4 +75,4 @@ function App() {
   )
 }
 
-export default App
+export default Counter
